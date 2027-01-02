@@ -4,10 +4,10 @@ export const fullscreenWallpaperConfig: FullscreenWallpaperConfig = {
 	enable: true,
 	src: {
 		desktop: [
-			"/assets/wallpaper/3712980239.mp4",
+			"/assets/wallpaper/3712980239-web.mp4",
 		],
 		mobile: [
-			"/assets/wallpaper/3712980239.mp4",
+			"/assets/wallpaper/3712980239-web.mp4",
 		],
 	},
 	position: "center",
@@ -16,7 +16,7 @@ export const fullscreenWallpaperConfig: FullscreenWallpaperConfig = {
 		interval: 5,
 	},
 	zIndex: -1,
-	// 全屏动态壁纸保持原画清晰度；透明度和模糊仅由用户在设置面板中调整。
+	// 全屏动态壁纸使用网页压缩版；透明度和模糊仅由用户在设置面板中调整。
 	opacity: 1,
 	blur: 0,
 	switchable: true,

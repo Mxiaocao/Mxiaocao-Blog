@@ -122,15 +122,15 @@ export const siteConfig: SiteConfig = {
 
 	banner: {
 		video: {
-			src: "/assets/wallpaper/3712980239.mp4",
-			poster: "/assets/wallpaper/3712980239-preview.jpg",
-			width: 3840,
-			height: 2160,
+			src: "/assets/wallpaper/3712980239-web.mp4",
+			poster: "/assets/wallpaper/3712980239-web.webp",
+			width: 1920,
+			height: 1080,
 		},
 		// 支持单张图片或图片数组，当数组长度 > 1 时自动启用轮播
 		src: {
-			desktop: ["/assets/wallpaper/3712980239-preview.jpg"], // 桌面横幅图片
-			mobile: ["/assets/wallpaper/3712980239-preview.jpg"], // 移动横幅图片
+			desktop: ["/assets/wallpaper/3712980239-web.webp"], // 桌面横幅图片
+			mobile: ["/assets/wallpaper/3712980239-web.webp"], // 移动横幅图片
 		}, // 使用本地横幅图片
 
 		position: "center", // 等同于 object-position，仅支持 'top', 'center', 'bottom'。默认为 'center'
